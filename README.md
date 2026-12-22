@@ -17,7 +17,7 @@ npm run test:drifted      # the same suite against the broken build: must fail
 
 ## What is under test
 
-A plain-Node service, no framework, so what is being tested is HTTP behaviour rather
+A plain-Node service, no framework, so what is being tested is HTTP behavior rather
 than a framework's conventions. Players, inventory and a leaderboard, with create, read,
 update, delete, pagination, validation errors, and one authenticated route. State is in
 memory and reset between tests.
@@ -78,7 +78,7 @@ DRIFT=brokenAuth       5 failed, 39 passed
 
 **No database, no network, no auth provider.** The service is in-memory and the session
 key is a fixture value, so there is nothing to provision and nothing to leak. This tests
-contract and HTTP behaviour, not persistence, concurrency under real load, or a real
+contract and HTTP behavior, not persistence, concurrency under real load, or a real
 identity system.
 
 **No performance or load testing.** Response times here mean nothing: the service is a
@@ -92,6 +92,6 @@ Three jobs. Jest on Node 18, 20 and 22. Newman against the generated collection,
 the collection being in sync. And a drift job asserting that both Jest and Newman exit
 non-zero against the broken build, and that every individual drift is caught by name.
 
-## Licence
+## License
 
 MIT

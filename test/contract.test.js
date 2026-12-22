@@ -5,7 +5,7 @@ const { CONTRACTS } = require("../contracts");
 /**
  * Drives every row of the contract table against the live service.
  *
- * The per-endpoint suites assert behaviour; this one asserts that the table itself is
+ * The per-endpoint suites assert behavior; this one asserts that the table itself is
  * honest, so the Postman collection generated from it describes a service that really
  * answers that way. Without this, the table could drift from the service and only the
  * generated collection would notice, in CI, as a confusing Newman failure.

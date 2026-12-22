@@ -14,7 +14,7 @@ const newId = (prefix) => `${prefix}-${++nextId}`;
 /**
  * A small game-services API: players, inventory, leaderboard.
  *
- * Plain Node, no framework, so the thing under test is the HTTP behaviour itself and not
+ * Plain Node, no framework, so the thing under test is the HTTP behavior itself and not
  * a framework's conventions. State is in memory and reset between tests, which is what
  * makes isolation assertable rather than hoped for.
  *
